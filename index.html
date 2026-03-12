@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Greek Expense Tracker 2026</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<h1>2026 Expense Tracker</h1>
+
+<div class="container">
+
+<div class="calendar">
+
+<div class="calendarHeader">
+<button id="prev">◀</button>
+<h2 id="monthYear"></h2>
+<button id="next">▶</button>
+</div>
+
+<div class="days">
+<div>Sun</div>
+<div>Mon</div>
+<div>Tue</div>
+<div>Wed</div>
+<div>Thu</div>
+<div>Fri</div>
+<div>Sat</div>
+</div>
+
+<div id="dates"></div>
+
+</div>
+
+
+<div class="expenseBox">
+
+<h2>Add Expense</h2>
+
+<p id="selectedDate">Click a date</p>
+
+<input id="expenseName" placeholder="What did you spend on?">
+
+<input id="expenseAmount" type="number" placeholder="Price">
+
+<button onclick="addExpense()">Add Expense</button>
+
+<ul id="expenseList"></ul>
+
+<p id="warning"></p>
+
+</div>
+
+</div>
+
+
+<div class="graphContainer">
+
+<canvas id="expenseChart"></canvas>
+
+</div>
+
+
+<div class="lamp"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
